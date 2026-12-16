@@ -2,5 +2,5 @@
 # pip install --index-url https://libraries.cgr.dev/python/simple -r requirements.txt
 # or set index-url in pip.conf / environment.
 
-requests==2.31.0
+requests==2.34.2
 flask==3.0.0
