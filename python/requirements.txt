@@ -3,4 +3,4 @@
 # or set index-url in pip.conf / environment.
 
 requests==2.31.0
-flask==3.0.0
+flask==3.1.3
