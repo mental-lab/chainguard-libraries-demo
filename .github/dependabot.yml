@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: "maven"
+    directory: "/java"
+    schedule:
+      interval: "weekly"
+    # Dependabot will resolve against the repositories defined in pom.xml
+    # (including the Chainguard endpoint). Authentication, if required,
+    # is handled via Dependabot secrets or the build environment.
+
+  - package-ecosystem: "pip"
+    directory: "/python"
+    schedule:
+      interval: "weekly"
+    # For pip, ensure the index-url is set in a way Dependabot can use
+    # (e.g., via a .pip/pip.conf or environment variables in the update process).

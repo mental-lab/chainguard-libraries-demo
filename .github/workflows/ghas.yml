@@ -1,0 +1,33 @@
+name: GHAS Demo
+
+on:
+  pull_request:
+  push:
+    branches: [ main ]
+
+permissions:
+  contents: read
+  pull-requests: write
+  security-events: write
+
+jobs:
+  dependency-review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dependency Review
+        uses: actions/dependency-review-action@v4
+        # Dependency Review examines the dependency graph.
+        # When the build resolves from Chainguard Libraries, the graph
+        # reflects those artifacts (and their SBOMs/provenance).
+
+  code-scanning:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v3
+        with:
+          languages: java, python
+      - name: Perform CodeQL Analysis
+        uses: github/codeql-action/analyze@v3

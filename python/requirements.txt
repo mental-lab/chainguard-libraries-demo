@@ -1,0 +1,6 @@
+# Example requirements. Configure pip to use Chainguard Libraries:
+# pip install --index-url https://libraries.cgr.dev/python/simple -r requirements.txt
+# or set index-url in pip.conf / environment.
+
+requests==2.31.0
+flask==3.0.0
